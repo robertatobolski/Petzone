@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Petzone</title>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Informações gerais</a>
+        <a href="cards.html">Clientes já cadastrados</a>
+        <a href="e-commerce.html">Produtos para seu pet</a>
+    </nav>
+
+    <header>
+        <h1>Petzone</h1>
+        <h2>Clientes já cadastrados</h2>
+    </header>
+
+    <div class="cards-container">
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <p>Tutor: <span id="modal-tutor"></span></p>
+            <p>Telefone: <span id="modal-tel"></span></p>
+            <p>Endereço: <span id="modal-address"></span></p>
+            <p>Data do atendimento: <span id="modal-date"></span></p>
+
+            <p>Pet: <span id="modal-pet"></span></p>
+            <p>Idade do pet: <span id="modal-age"></span></p>
+            <p>Porte: <span id="modal-size"></span></p>
+        </div>
+    </div>
+
+    <script src="./clientes.js"></script>
+</body>
+</html>

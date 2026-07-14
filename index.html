@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Petzone</title>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Informações gerais</a>
+        <a href="cards.html">Clientes já cadastrados</a>
+        <a href="e-commerce.html">Produtos para seu pet</a>
+    </nav>
+
+    <div id="container">
+    <header>
+        <img id="img-logo" src="Petzone.png" alt="Imagem da logo">
+    </header>
+   
+    <div id="right">
+    <h1>Petzone</h1>
+    <h2>Informações gerais</h2>
+    <p class="description">O Petzone é especializado em cuidados completos
+        para cães e gatos, oferecendo banho, tosa e venda de produtos com
+        todo carinho que seu pet merece.
+    </p>
+
+<form id="register">
+
+    <div class="tutor">
+            <h3>Tutor </h3>
+            <div class="label">
+            <label for="tutorName">Nome:</label>
+            <input type="text" id="tutorName" name="tutorName"/>
+            </div>
+
+            <div class="label">
+            <label for="tel">Telefone: </label>
+            <input type="tel" id="tel" name="tel"/>
+            </div>
+
+            <div class="label">
+            <label for="address">Endereço: </label>
+            <input type="text" id="address" name="address" placeholder="Rua, número, bairro" required>
+            </div>
+
+            <div class="label">
+            <label for="date">Data do atendimento: </label>
+            <input type="date" id="date" name="date"/>
+            </div>
+        </div>
+
+        <div class="pet">
+            <h3>Pet</h3>
+            <div class="label">
+            <label for="petName">Nome: </label>
+            <input type="text" name="petName" id="petName">
+            </div>
+
+            <div class="label">
+            <label for="age">Idade: </label>
+            <input type="number" name="age" id="age"/>
+            </div>
+            
+            <div class="label">
+            <label for="size">Porte: </label>
+            <input type="text" name="size" id="size"/>
+            </div>
+        </div>
+        
+        <button type="submit" id="submit">Cadastrar</button>
+    </form>
+    </div>
+    </div>
+    <script src="./cadastro.js"></script>
+</body>
+</html>

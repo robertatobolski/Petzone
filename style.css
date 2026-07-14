@@ -1,0 +1,179 @@
+:root{
+    --blue: #0F2E5F;
+    --orange: #F68B1F;
+    --lightGray: #C8CDD3;
+    --lightOrage: #F5C06A;
+    --lightBlue: #374c6e;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #FDFAF5;
+
+}
+
+nav{
+    height: 70px;
+    background-color: var(--blue);
+    display: flex;
+    justify-content: space-around;
+}
+
+a{
+    background-color: var(--blue);
+    color: #FFFFFF;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+h1{
+    color: var(--orange);
+    font-size: 60px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+h2{
+    font-size: 45px;
+    margin: 10px;
+    color: var(--blue);
+}
+
+h3{
+    background-color: var(--lightOrage);
+    margin: 5px;
+}
+
+#img-logo{
+    height: 350px;
+    display: flex;
+    justify-content: right;
+}
+
+#container{
+    display: flex;
+}
+
+#right{
+    display: flex;
+    flex-direction: column;
+    margin: 30px 40px;
+    width: 100vw;
+}
+
+.description{
+    font-size: 25px;
+}
+
+#register{
+    font-size: 20px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    border-color: var(--orange);
+    font-size: 20px;
+}
+
+.tutor, .pet{
+    background-color: var(--lightOrage);
+    border-radius: 5px;
+    margin: 10px;
+    width: 400px;
+}
+
+.label{
+    display: flex;
+    margin: 10px;
+    background-color: var(--lightOrage);
+}
+
+#submit{
+    margin-top: 30px;
+    width: 400px;
+    background-color: var(--lightGray);
+    font-size: 20px;
+}
+
+.cards-container{
+    margin: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+}
+
+.card{
+    background-color: var(--lightBlue);
+    color: var(--lightGray);
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    background-color: var(--blue);
+    padding: 20px;
+    border-radius: 5px;
+    width: 400px;
+    color: var(--lightGray);
+    font-size: 20px;
+}
+
+.close-modal{
+    cursor: pointer;
+
+}
+
+.card img {
+    width: 160px;
+    height: 260px;
+    object-fit: cover;
+}
+
+.itens-container .card {
+    display: flex;
+    flex-direction: column;
+}
+
+.itens-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 20px;
+}
+
+@media (min-width: 600px) {
+    .itens-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1000px) {
+    .itens-container {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
